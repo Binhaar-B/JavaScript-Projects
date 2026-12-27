@@ -15,3 +15,4 @@ console.log(tell)
 console.log(Name)
 console.log(add)
 console.log(age)
+let snike = 'mas'
