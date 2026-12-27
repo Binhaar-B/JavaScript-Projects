@@ -12,3 +12,4 @@ let age = 25
 let add = 'xamar jajab'
 let tell = 2532566
 console.log(tell)
+console.log(Name)
