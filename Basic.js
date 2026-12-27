@@ -14,3 +14,4 @@ let tell = 2532566
 console.log(tell)
 console.log(Name)
 console.log(add)
+console.log(age)
